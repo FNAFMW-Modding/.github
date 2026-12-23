@@ -1,2 +1,94 @@
-# .github
+# FNAF MW Modding
+
+A community organization to group, showcase and develop addons (using the MW addon system) and custom Java mods for **FNAF: Management Wanted**.
+
+---
+
+## How to Contribute
+
+Want to help out or share your own project? Read our [Contributing Guide](https://github.com/FNAFMW-Modding/.github/blob/main/CONTRIBUTING.md) to get started.
+
+---
+
+## Projects
+
+<details>
+<summary><b>Mods</b></summary>
+<br>
+
+Custom Java mods that add new content or change game mechanics.
+
+**Team:** [@FNAFMW-Modding/java-mod-maker](https://github.com/orgs/FNAFMW-Modding/teams/java-mod-maker)
+
+| Name | Description | Version | Creator | Link |
+|------|-------------|---------|---------|------|
+| *Coming soon* | | | | |
+
+<br>
+</details>
+
+<details>
+<summary><b>Addons</b></summary>
+<br>
+
+Additional content built with the MW addon system, without the need for a full Java mod.
+
+**Team:** [@FNAFMW-Modding/addon-maker](https://github.com/orgs/FNAFMW-Modding/teams/addon-maker)
+
+> **Note:** The addon system is not available yet.
+
+| Name | Description | Version | Creator | Link |
+|------|-------------|---------|---------|------|
+| *Coming soon* | | | | |
+
+<br>
+</details>
+
+<details>
+<summary><b>Maps</b></summary>
+<br>
+
+Playable worlds, such as recreated locations or original creations.
+
+**Team:** [@FNAFMW-Modding/map-maker](https://github.com/orgs/FNAFMW-Modding/teams/map-maker)
+
+| Name | Description | Creator | Link |
+|------|-------------|---------|------|
+| *Coming soon* | | | |
+
+<br>
+</details>
+
+<details>
+<summary><b>Other</b></summary>
+<br>
+
+Projects that do not fit into the other categories, such as tools or resource packs.
+
+| Name | Description | Version | Creator | Extra | Link |
+|------|-------------|---------|---------|-------|------|
+| *Coming soon* | | | | | |
+
+<br>
+</details>
+
+<details>
+<summary><b>Links</b></summary>
+<br>
+
+- [Website](https://fnafmw-modding.dev) <---- not out yet
+- [Discord](https://discord.gg/channels/@me) <--- comming soon
+
+<br>
+</details>
+
+---
+
+## Disclaimer
+
+**NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**
+
+This is an unofficial, fan-made community project. We are not affiliated with, endorsed or sponsored by Scott Cawthon, Scottgames, OVDR Studios, Mojang Studios or Microsoft.
+
+*Five Nights at Freddy's*, *Minecraft* and all related names, characters and assets are the property of their respective owners. All projects listed here belong to their respective creators.# .github
 README for this Organization
