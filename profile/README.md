@@ -6,7 +6,7 @@ A community organization to group, showcase and develop addons (using the MW add
 
 ## How to Contribute
 
-Want to help out or share your own project? Read our [Contributing Guide](https://github.com/FNAFMW-Modding/.github/blob/main/CONTRIBUTING.md) to get started.
+Want to help out or share your own project? Read our [Contributing Guide](https://github.com/FNAFMW-Modding/.github/blob/main/profile/CONTRIBUTING.md) to get started.
 
 ---
 
