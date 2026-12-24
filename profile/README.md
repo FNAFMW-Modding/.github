@@ -30,9 +30,9 @@ Custom Java mods that add new content or change game mechanics.
 
 **Team:** [@FNAFMW-Modding/java-mod-maker](https://github.com/orgs/FNAFMW-Modding/teams/java-mod-maker)
 
-| Name | Description | Version | Creator | Link |
-|------|-------------|---------|---------|------|
-| *Coming soon* | | | | |
+| Name | Description | Version | Creator | Link | Last updated |
+|------|-------------|---------|---------|------|--------------|
+| *Coming soon* | | | | | <relative-time datetime="" format="relative" threshold="P100Y">unset/render-error</relative-time> |
 
 <br>
 </details>
@@ -47,9 +47,9 @@ Additional content built with the MW addon system, without the need for a full J
 
 > **Note:** The addon system is not available yet.
 
-| Name | Description | Version | Creator | Link |
-|------|-------------|---------|---------|------|
-| *Coming soon* | | | | |
+| Name | Description | Version | Creator | Link | Last updated |
+|------|-------------|---------|---------|------|--------------|
+| *Coming soon* | | | | | <relative-time datetime="" format="relative" threshold="P100Y">unset/render-error</relative-time> |
 
 <br>
 </details>
@@ -62,9 +62,9 @@ Playable worlds, such as recreated locations or original creations.
 
 **Team:** [@FNAFMW-Modding/map-maker](https://github.com/orgs/FNAFMW-Modding/teams/map-maker)
 
-| Name | Description | Creator | Link |
-|------|-------------|---------|------|
-| *Coming soon* | | | |
+| Name | Description | Creator | Link | Last updated |
+|------|-------------|---------|------|--------------|
+| *Coming soon* | | | | <relative-time datetime="" format="relative" threshold="P100Y">unset/render-error</relative-time> |
 
 <br>
 </details>
@@ -75,9 +75,9 @@ Playable worlds, such as recreated locations or original creations.
 
 Projects that do not fit into the other categories, such as tools or resource packs.
 
-| Name | Description | Version | Creator | Extra | Link |
-|------|-------------|---------|---------|-------|------|
-| *Coming soon* | | | | | |
+| Name | Description | Version | Creator | Extra | Link | Last updated |
+|------|-------------|---------|---------|-------|------|--------------|
+| *Coming soon* | | | | | | <relative-time datetime="" format="relative" threshold="P100Y">unset/render-error</relative-time> |
 
 <br>
 </details>
