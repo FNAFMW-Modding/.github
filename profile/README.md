@@ -4,6 +4,16 @@ A community organization to group, showcase and develop addons (using the MW add
 
 ---
 
+
+
+[![Discord](https://img.shields.io/badge/Discord-5865f2?style=for-the-badge&logo=Discord&logoColor=white)](https://discord.gg/channels/@me)
+[![Website](https://img.shields.io/badge/Website-1E293B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fnafmw-modding.dev)
+
+
+
+
+
+
 ## How to Contribute
 
 Want to help out or share your own project? Read our [Contributing Guide](https://github.com/FNAFMW-Modding/.github/blob/main/profile/CONTRIBUTING.md) to get started.
@@ -68,16 +78,6 @@ Projects that do not fit into the other categories, such as tools or resource pa
 | Name | Description | Version | Creator | Extra | Link |
 |------|-------------|---------|---------|-------|------|
 | *Coming soon* | | | | | |
-
-<br>
-</details>
-
-<details>
-<summary><b>Links</b></summary>
-<br>
-
-- [Website](https://fnafmw-modding.dev) <---- not out yet
-- [Discord](https://discord.gg/channels/@me) <--- comming soon
 
 <br>
 </details>
