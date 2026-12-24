@@ -1,6 +1,6 @@
 # FNAF MW Modding
 
-A community organization to group, showcase and develop addons (using the MW addon system) and custom Java mods for **FNAF: Management Wanted**.
+A community organization to group, showcase and develop addons (using the MW addon system), custom Java mods, Resourcepacks and Datapacks for **FNAF: Management Wanted**.
 
 ---
 
