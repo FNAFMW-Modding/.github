@@ -4,14 +4,14 @@ A community organization to group, showcase and develop addons (using the MW add
 
 ---
 
-
-
-[![Discord](https://img.shields.io/badge/Discord-5865f2?style=for-the-badge&logo=Discord&logoColor=white)](https://discord.gg/channels/@me)
-[![Website](https://img.shields.io/badge/Website-1E293B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fnafmw-modding.dev)
-
-
-
-
+<div align="center">
+  <a href="https://discord.gg/channels/@me">
+    <img src="https://img.shields.io/badge/Discord-5865f2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
+  <a href="https://fnafmw-modding.dev">
+    <img src="https://img.shields.io/badge/Website-1E293B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  </a>
+</div>
 
 
 ## How to Contribute
