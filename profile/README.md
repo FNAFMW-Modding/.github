@@ -55,6 +55,36 @@ Additional content built with the MW addon system, without the need for a full J
 </details>
 
 <details>
+<summary><b>Datapacks</b></summary>
+<br>
+
+Additional content built using Minecraft's datapack system, without the need for a full Java mod.
+
+**Team:** [@FNAFMW-Modding/datapack-maker](https://github.com/orgs/FNAFMW-Modding/teams/datapack-maker)
+
+| Name | Description | Version | Creator | Link | Last updated |
+|------|-------------|---------|---------|------|--------------|
+| *Coming soon* | | | | | <relative-time datetime="" format="relative" threshold="P100Y">unset/render-error</relative-time> |
+
+<br>
+</details>
+
+<details>
+<summary><b>Resourcepacks</b></summary>
+<br>
+
+Minecraft resource packs that change the game's textures, sounds, or other assets.
+
+**Team:** [@FNAFMW-Modding/resourcepack-maker](https://github.com/orgs/FNAFMW-Modding/teams/resourcepack-maker)
+
+| Name | Description | Version | Creator | Link | Last updated |
+|------|-------------|---------|---------|------|--------------|
+| *Coming soon* | | | | | <relative-time datetime="" format="relative" threshold="P100Y">unset/render-error</relative-time> |
+
+<br>
+</details>
+
+<details>
 <summary><b>Maps</b></summary>
 <br>
 
