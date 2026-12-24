@@ -103,7 +103,7 @@ Playable worlds, such as recreated locations or original creations.
 <summary><b>Other</b></summary>
 <br>
 
-Projects that do not fit into the other categories, such as tools or resource packs.
+Projects that do not fit into the other categories, such as tools or music collections.
 
 | Name | Description | Version | Creator | Extra | Link | Last updated |
 |------|-------------|---------|---------|-------|------|--------------|
