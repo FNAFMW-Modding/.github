@@ -120,5 +120,4 @@ Projects that do not fit into the other categories, such as tools or resource pa
 
 This is an unofficial, fan-made community project. We are not affiliated with, endorsed or sponsored by Scott Cawthon, Scottgames, OVDR Studios, Mojang Studios or Microsoft.
 
-*Five Nights at Freddy's*, *Minecraft* and all related names, characters and assets are the property of their respective owners. All projects listed here belong to their respective creators.# .github
-README for this Organization
+*Five Nights at Freddy's*, *Minecraft* and all related names, characters and assets are the property of their respective owners. All projects listed here belong to their respective creators.
